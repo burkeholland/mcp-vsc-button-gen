@@ -2,6 +2,10 @@
 
 A tiny MCP server that generates VS Code MCP install buttons (Stable + Insiders) for NPX-based servers.
 
+<a href="https://glama.ai/mcp/servers/@burkeholland/mcp-vsc-button-gen">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@burkeholland/mcp-vsc-button-gen/badge" alt="VS Code Button Generator MCP server" />
+</a>
+
 - Runtime: Node (stdio transport)
 - Command: npx mcp-vsc-button-gen
 
